@@ -4,12 +4,13 @@ You are validating an AI-first Roblox development harness, not merely finishing 
 
 Read, in order:
 1. `AGENTS.md`
-2. `docs/HARNESS_CONTEXT.md`
-3. `GAME.md`
-4. `docs/OWNERSHIP.md`
-5. `docs/ARCHITECTURE.md`
-6. `docs/TESTING.md`
-7. `docs/SECURITY.md`
+2. `docs/FACTORY_ROLE.md`
+3. `docs/HARNESS_CONTEXT.md`
+4. `GAME.md`
+5. `docs/OWNERSHIP.md`
+6. `docs/ARCHITECTURE.md`
+7. `docs/TESTING.md`
+8. `docs/SECURITY.md`
 
 Then inspect the repository and current Git state. Do not assume the existing implementation is correct.
 
@@ -31,6 +32,11 @@ Bring the Crystal Rush validation project to a genuinely verified playable state
 Do not expand product scope unless it is necessary to validate the harness.
 
 If repository setup, agent instructions, tooling, verification scripts, or ownership rules create unnecessary friction, treat that as a harness/template defect and improve the reusable design rather than adding an opaque one-off workaround.
+
+For new reusable proposals, also apply `docs/FACTORY_ROLE.md`: show the real consumer
+failure/friction that justifies the change, avoid speculative shared machinery, and
+report the added complexity/migration cost. Crystal Rush is a validation workload,
+not a reason to build product features.
 
 Do not claim completion unless both repository verification and required Studio/MCP runtime verification have actually passed. If a required environment capability is unavailable, state exactly what remains pending.
 
